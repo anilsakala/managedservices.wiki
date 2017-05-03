@@ -3,5 +3,6 @@ Two important pillars in lean
 * Stop the line
 
 
-Waste * 
+Waste
 
+* Write less code ()
